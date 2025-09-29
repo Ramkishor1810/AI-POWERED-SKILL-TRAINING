@@ -1,0 +1,493 @@
+{
+    "Web Development": {
+        "basic": {
+            "title": "Web Development - Basic Level",
+            "content": "Web development is the process of creating websites and web applications that run on browsers. At the basic level, understanding HTML, CSS, and JavaScript is crucial.\n\n            ## HTML (HyperText Markup Language)\n            HTML is the backbone of web development, used to structure content on the web. It defines the elements that make up a webpage, such as headings, paragraphs, lists, links, and images.\n\n            - Elements & Tags: HTML consists of elements enclosed in tags, such as <h1>, <p>, and <a>.\n            - Forms & Inputs: Forms allow user input through text fields, radio buttons, checkboxes, and submit buttons.\n            - Tables & Lists: HTML provides structured ways to present tabular data and lists.\n            - Semantic HTML: Using proper tags (<article>, <section>, <nav>) improves SEO and accessibility.\n            - Multimedia Elements: HTML supports embedding images, videos, and audio files.\n            - HTML5 APIs: Features like Geolocation, Web Storage, and Canvas enhance interactivity.\n\n            ## CSS (Cascading Style Sheets)\n            CSS is responsible for styling web pages and making them visually appealing.\n\n            - Selectors & Properties: CSS uses selectors (class, id, element) to apply styles.\n            - Box Model: Understanding margins, padding, borders, and content areas.\n            - Flexbox & Grid: Modern CSS layouts that simplify responsive designs.\n            - Animations & Transitions: Enhancing user experience with CSS animations.\n            - Media Queries: Making websites responsive for different screen sizes.\n            - CSS Preprocessors: Using SASS and LESS for better styling management.\n\n            ## JavaScript\n            JavaScript is a scripting language that enables interactivity on web pages.\n\n            - Variables & Data Types: Understanding var, let, const, numbers, strings, and arrays.\n            - Functions & Loops: Writing reusable code and iterating through elements.\n            - Event Handling: Adding interactivity with onclick, onmouseover, and other event listeners.\n            - DOM Manipulation: Changing page elements dynamically using JavaScript.\n            - Asynchronous JavaScript: Understanding Promises, Async/Await, and AJAX.\n            - ES6 Features: Arrow functions, template literals, destructuring, and modules.\n\n            ## Project Work\n            Beginners will build a simple static website with navigation, images, and form elements to practice the fundamentals.\n            \n            Example Project: Build a personal portfolio website using HTML, CSS, and JavaScript with a contact form and basic styling.\n            \n            Extended Project: Develop a simple to-do list application using JavaScript for interactivity.",
+            "quiz": [
+                {
+                  "question": "What does HTML stand for?",
+                  "options": ["HyperText Markup Language", "HighText Machine Language", "Hyperlink Markup Language", "Home Tool Markup Language"],
+                  "answer": "HyperText Markup Language",
+                  "explanation": "HTML stands for HyperText Markup Language, which is used to create web pages."
+                },
+                {
+                  "question": "Which CSS property controls text size?",
+                  "options": ["font-size", "text-style", "text-size", "font-style"],
+                  "answer": "font-size",
+                  "explanation": "The `font-size` property in CSS controls the size of the text."
+                }
+              ]
+        },
+        "intermediate": {
+            "title": "Web Development - Intermediate Level",
+            "content": "At the intermediate level, developers start creating dynamic websites using JavaScript frameworks, CSS frameworks, and APIs.\n\n            ## React.js\n            React is a popular front-end library that simplifies UI development.\n\n            - JSX & Components: Writing UI components using JavaScript XML syntax.\n            - State & Props: Managing data within components for dynamic UI updates.\n            - Hooks & Lifecycle Methods: Handling state changes and component updates.\n            - Routing with React Router: Implementing single-page application navigation.\n            - Context API: Managing global state without using Redux.\n\n            ## CSS Frameworks\n            Frameworks like Bootstrap and Tailwind CSS simplify styling.\n\n            - Utility Classes (Tailwind CSS): Writing responsive styles efficiently.\n            - Pre-built Components (Bootstrap): Using modals, buttons, and grids.\n            - SCSS & Styled Components: Writing modular and reusable CSS.\n\n            ## APIs (Application Programming Interfaces)\n            APIs allow developers to fetch and send data to web servers.\n\n            - RESTful APIs: Communicating with web services through HTTP methods.\n            - Fetch & Axios: Retrieving and sending data asynchronously.\n            - GraphQL: Querying and mutating data with a flexible API structure.\n            - Authentication APIs: Implementing OAuth and JWT for secure logins.\n\n            ## Routing & State Management\n            - React Router: Navigating between pages efficiently.\n            - Redux & Context API: Managing application-wide state.\n\n            ## Project Work\n            Developers will build a dynamic, responsive web application, such as a weather app or a task manager, to implement React concepts.\n\n            Example Project: Develop a movie search application that fetches data from an external API and displays results dynamically.\n            \n            Extended Project: Build a blogging platform with user authentication and content management.",
+            "quiz": [
+            {
+                "question": "Which JavaScript framework is used for building UI components?",
+                "options": [
+                    "Angular",
+                    "React",
+                    "Vue",
+                    "All of the above"
+                ],
+                "answer": "All of the above",
+                "explanation": "React, Angular, and Vue are all JavaScript frameworks/libraries used for UI development."
+            },
+            {
+                "question": "Which React feature helps in managing state without Redux?",
+                "options": [
+                    "useEffect",
+                    "useState",
+                    "useContext",
+                    "useMemo"
+                ],
+                "answer": "useContext",
+                "explanation": "The `useContext` hook in React allows state management without Redux."
+            },
+            {
+                "question": "What does RESTful API stand for?",
+                "options": [
+                    "Representational State Transfer",
+                    "Remote Execution and Secure Transactions",
+                    "Responsive Server Transactions",
+                    "Resource Execution and Structured Transfer"
+                ],
+                "answer": "Representational State Transfer",
+                "explanation": "RESTful API stands for Representational State Transfer, which is an architectural style for designing networked applications."
+            },
+            {
+                "question": "Which CSS framework provides utility-first styling?",
+                "options": [
+                    "Bootstrap",
+                    "Foundation",
+                    "Tailwind CSS",
+                    "Bulma"
+                ],
+                "answer": "Tailwind CSS",
+                "explanation": "Tailwind CSS is a utility-first framework that allows rapid UI development with pre-built classes."
+            }
+        ]
+        },
+        "expert": {
+            "title": "Web Development - Expert Level",
+            "content": "Expert-level web development focuses on full-stack development, server-side programming, and databases.\n\n            ## Backend Development\n            Using Node.js and Express.js to build server-side applications.\n\n            - Building APIs: Creating RESTful and GraphQL APIs.\n            - Middleware & Authentication: Implementing security layers using JWT and OAuth.\n            - Database Connections: Connecting Express.js with MongoDB and PostgreSQL.\n            - Microservices Architecture: Structuring applications into independent services.\n            - Serverless Computing: Deploying functions without managing servers.\n\n            ## Databases\n            Understanding relational (SQL) and NoSQL databases.\n\n            - SQL Databases: Learning MySQL, PostgreSQL, and database normalization.\n            - NoSQL Databases: Working with MongoDB and document-based storage.\n            - ORMs & Query Optimization: Using Sequelize, Prisma, and Mongoose for efficient data handling.\n            - Caching Strategies: Implementing Redis and Memcached for performance improvement.\n\n            ## Authentication & Security\n            - User Authentication: Implementing login systems with bcrypt, JWT, and OAuth.\n            - Data Protection: Preventing SQL injection, XSS, and CSRF attacks.\n            - Role-based Access Control: Managing user permissions securely.\n            - Security Audits: Conducting vulnerability testing and threat assessments.\n\n            ## Deployment & DevOps\n            - Cloud Deployment: Deploying applications on AWS, Vercel, and Heroku.\n            - Docker & Kubernetes: Containerizing applications for scalability.\n            - CI/CD Pipelines: Automating deployment with GitHub Actions and Jenkins.\n            - Load Balancing & Caching: Ensuring high availability and performance.\n\n            ## Project Work\n            Developing a full-stack application, such as an e-commerce website or social media platform, integrating frontend, backend, and database management.\n\n            Example Project: Build a full-stack e-commerce application with user authentication, product management, and payment gateway integration.\n            \n            Extended Project: Create a real-time chat application using WebSockets and database synchronization.",
+            "quiz": [
+            {
+                "question": "Which backend framework is commonly used with Node.js?",
+                "options": [
+                    "Django",
+                    "Spring Boot",
+                    "Express.js",
+                    "Laravel"
+                ],
+                "answer": "Express.js",
+                "explanation": "Express.js is a fast and lightweight backend framework commonly used with Node.js."
+            },
+            {
+                "question": "Which NoSQL database is document-based?",
+                "options": [
+                    "MySQL",
+                    "PostgreSQL",
+                    "MongoDB",
+                    "SQLite"
+                ],
+                "answer": "MongoDB",
+                "explanation": "MongoDB is a document-based NoSQL database used for flexible and scalable data storage."
+            },
+            {
+                "question": "Which tool is used for containerization in DevOps?",
+                "options": [
+                    "Docker",
+                    "Jenkins",
+                    "Kubernetes",
+                    "AWS Lambda"
+                ],
+                "answer": "Docker",
+                "explanation": "Docker is a containerization tool used in DevOps to deploy applications in isolated environments."
+            },
+            {
+                "question": "Which authentication method is used for securing REST APIs?",
+                "options": [
+                    "JWT",
+                    "OAuth",
+                    "Basic Authentication",
+                    "All of the above"
+                ],
+                "answer": "All of the above",
+                "explanation": "JWT, OAuth, and Basic Authentication are all methods used to secure REST APIs."
+            }
+        ]
+        }
+    },
+        "Data Science": {
+            "basic": {
+                "title": "Data Science - Basic Level",
+                "content": "Data Science is the field of extracting insights and knowledge from structured and unstructured data using statistical, mathematical, and computational techniques.\n\n            ## Introduction to Data Science\n            - Understanding Data Science and its applications in real-world industries.\n            - Differences between Data Science, Machine Learning, and Artificial Intelligence.\n            - Importance of Data Science in decision-making and automation.\n            - History and evolution of Data Science as a field.\n            - Career opportunities and roles in Data Science.\n\n            ## Python for Data Science\n            - Python Basics: Variables, Data Types, Loops, Functions, and OOP concepts.\n            - Libraries: NumPy (mathematical computations), Pandas (data manipulation), Matplotlib & Seaborn (visualization).\n            - Working with Jupyter Notebook and Google Colab for interactive coding.\n            - Data Structures in Python: Lists, Tuples, Dictionaries, Sets.\n            - File Handling: Reading and writing files in different formats.\n\n            ## Statistics & Probability\n            - Descriptive Statistics: Mean, Median, Mode, Variance, Standard Deviation.\n            - Probability Theory: Probability Distributions (Normal, Poisson, Binomial, etc.).\n            - Inferential Statistics: Hypothesis Testing, Confidence Intervals, p-values.\n            - Correlation and Causation.\n            - Central Limit Theorem and its significance.\n\n            ",
+                "quiz": [
+            {
+                "question": "What is the primary goal of Data Science?",
+                "options": [
+                    "To create websites",
+                    "To analyze and extract insights from data",
+                    "To develop mobile applications",
+                    "To perform hardware repairs"
+                ],
+                "answer": "To analyze and extract insights from data",
+                "explanation": "Data Science focuses on extracting insights and knowledge from data to drive decision-making."
+            },
+            {
+                "question": "Which Python library is used for data manipulation?",
+                "options": [
+                    "Matplotlib",
+                    "NumPy",
+                    "Pandas",
+                    "Scikit-learn"
+                ],
+                "answer": "Pandas",
+                "explanation": "Pandas is a powerful Python library used for data manipulation and analysis."
+            },
+            {
+                "question": "What does the term 'p-value' indicate in hypothesis testing?",
+                "options": [
+                    "Probability of rejecting a true null hypothesis",
+                    "Probability of observing the data given that the null hypothesis is true",
+                    "A measure of the variance in the dataset",
+                    "A method of scaling data"
+                ],
+                "answer": "Probability of observing the data given that the null hypothesis is true",
+                "explanation": "The p-value helps determine the significance of results in hypothesis testing."
+            },
+            {
+                "question": "What is the difference between supervised and unsupervised learning?",
+                "options": [
+                    "Supervised learning has labeled data; unsupervised learning does not",
+                    "Unsupervised learning has labels, supervised does not",
+                    "Both are the same",
+                    "Supervised learning is only used in deep learning"
+                ],
+                "answer": "Supervised learning has labeled data; unsupervised learning does not",
+                "explanation": "In supervised learning, the model learns from labeled data, whereas in unsupervised learning, the model finds patterns without predefined labels."
+            },
+            {
+                "question": "What is the purpose of data cleaning?",
+                "options": [
+                    "To make data more complex",
+                    "To prepare and improve data quality for analysis",
+                    "To add missing values",
+                    "To reduce dataset size"
+                ],
+                "answer": "To prepare and improve data quality for analysis",
+                "explanation": "Data cleaning removes inconsistencies, missing values, and errors to improve data quality."
+            }
+        ]
+            },
+            "intermediate": {
+                "title": "Data Science - Intermediate Level",
+                "content": "At this level, we dive into Machine Learning, Feature Engineering, and advanced Data Analytics techniques.\n\n            ## Machine Learning Basics\n            - **Supervised Learning:** Regression (Linear, Logistic), Classification (Decision Trees, SVM, KNN).\n            - **Unsupervised Learning:** Clustering (K-Means, Hierarchical), Dimensionality Reduction (PCA).\n            - **Model Evaluation:** Accuracy, Precision, Recall, Confusion Matrix, ROC Curve.\n            \n            ## Feature Engineering & Selection\n            - Importance of feature selection in model performance.\n            - Handling categorical variables (One-Hot Encoding, Label Encoding).\n            - Removing multicollinearity and redundant features.\n            \n            ## Model Optimization & Hyperparameter Tuning\n            - Grid Search & Randomized Search for hyperparameter tuning.\n            - Cross-validation techniques (K-Fold, Stratified K-Fold).\n            - Regularization techniques (L1, L2, Elastic Net) to prevent overfitting.\n            \n             ",
+                "quiz": [
+            {
+                "question": "What is the primary advantage of using PCA?",
+                "options": [
+                    "It increases the number of features",
+                    "It reduces dimensionality while retaining important information",
+                    "It adds noise to data",
+                    "It converts data into categorical variables"
+                ],
+                "answer": "It reduces dimensionality while retaining important information",
+                "explanation": "Principal Component Analysis (PCA) reduces the number of dimensions while maintaining the most significant variance in data."
+            },
+            {
+                "question": "How does K-Fold cross-validation improve model performance?",
+                "options": [
+                    "By increasing training data",
+                    "By avoiding overfitting and providing a reliable performance estimate",
+                    "By decreasing dataset size",
+                    "By making predictions more random"
+                ],
+                "answer": "By avoiding overfitting and providing a reliable performance estimate",
+                "explanation": "K-Fold cross-validation splits data into multiple subsets to evaluate model performance more effectively."
+            },
+            {
+                "question": "What is the purpose of regularization in machine learning?",
+                "options": [
+                    "To increase model complexity",
+                    "To penalize large coefficients and reduce overfitting",
+                    "To improve feature selection",
+                    "To generate new features"
+                ],
+                "answer": "To penalize large coefficients and reduce overfitting",
+                "explanation": "Regularization techniques (L1, L2) prevent overfitting by constraining model complexity."
+            },
+            {
+                "question": "How does one-hot encoding work?",
+                "options": [
+                    "It converts categorical variables into a numerical format using binary vectors",
+                    "It deletes categorical variables from the dataset",
+                    "It replaces categorical values with random numbers",
+                    "It merges multiple categorical variables into one feature"
+                ],
+                "answer": "It converts categorical variables into a numerical format using binary vectors",
+                "explanation": "One-hot encoding transforms categorical data into binary format, where each category is represented by a unique binary vector."
+            },
+            {
+                "question": "What is the difference between accuracy and precision in classification?",
+                "options": [
+                    "Accuracy measures overall correctness, while precision focuses on the positive class",
+                    "Precision and accuracy are the same",
+                    "Precision measures the number of false positives",
+                    "Accuracy is always higher than precision"
+                ],
+                "answer": "Accuracy measures overall correctness, while precision focuses on the positive class",
+                "explanation": "Accuracy considers all correct predictions, while precision evaluates the correctness of positive predictions."
+            }
+        ]
+            },
+            "expert": {
+                "title": "Data Science - Expert Level",
+                "content": "At the expert level, Data Science involves Deep Learning, Big Data, Cloud Computing, and AI-driven analytics.\n\n            ## Deep Learning\n            - Introduction to Neural Networks and Deep Learning architectures.\n            - Convolutional Neural Networks (CNNs) for image processing.\n            - Recurrent Neural Networks (RNNs) and LSTMs for sequential data.\n            - Transformers and Attention Mechanisms (BERT, GPT) for NLP.\n            \n            ## Big Data & Cloud Computing\n            - Working with large-scale datasets using Hadoop and Spark.\n            - Data Warehousing: Snowflake, Amazon Redshift, Google BigQuery.\n            - Distributed Computing: Apache Kafka, Dask.\n            - Cloud Platforms: Deploying ML models on AWS, GCP, Azure.\n            \n           ",
+                "quiz": [
+            {
+                "question": "What is the main advantage of using deep learning over traditional ML algorithms?",
+                "options": [
+                    "Deep learning requires less data",
+                    "Deep learning automatically extracts features from data",
+                    "Deep learning is always faster",
+                    "Traditional ML is better for large datasets"
+                ],
+                "answer": "Deep learning automatically extracts features from data",
+                "explanation": "Deep learning models can automatically extract important features without manual feature engineering."
+            },
+            {
+                "question": "How does backpropagation work in neural networks?",
+                "options": [
+                    "It updates weights by propagating errors backward",
+                    "It randomly assigns new weights",
+                    "It increases learning rate over time",
+                    "It replaces neurons in hidden layers"
+                ],
+                "answer": "It updates weights by propagating errors backward",
+                "explanation": "Backpropagation optimizes neural networks by adjusting weights based on error gradients."
+            },
+            {
+                "question": "What is the role of Apache Spark in Big Data analytics?",
+                "options": [
+                    "It is used for real-time and large-scale data processing",
+                    "It is a relational database",
+                    "It is a cloud storage service",
+                    "It is a machine learning framework"
+                ],
+                "answer": "It is used for real-time and large-scale data processing",
+                "explanation": "Apache Spark enables distributed computing for processing large datasets efficiently."
+            },
+            {
+                "question": "What are the advantages of using cloud platforms for machine learning?",
+                "options": [
+                    "Scalability, flexibility, and cost-effectiveness",
+                    "Limited data storage",
+                    "Slower model training",
+                    "More manual feature selection"
+                ],
+                "answer": "Scalability, flexibility, and cost-effectiveness",
+                "explanation": "Cloud platforms provide scalable infrastructure, reducing costs and improving accessibility for ML applications."
+            },
+            {
+                "question": "What is the difference between CNNs and RNNs?",
+                "options": [
+                    "CNNs are used for image data, RNNs for sequential data",
+                    "RNNs are better for images, CNNs for text",
+                    "CNNs are always faster than RNNs",
+                    "RNNs require less data than CNNs"
+                ],
+                "answer": "CNNs are used for image data, RNNs for sequential data",
+                "explanation": "Convolutional Neural Networks (CNNs) are used for image-related tasks, while Recurrent Neural Networks (RNNs) handle sequential data like time series and text."
+            }
+        ]
+            }
+        },
+                    "AI & ML": {
+                "basic": {
+                    "title": "AI & ML - Basic Level",
+                    "content": "Artificial Intelligence (AI) and Machine Learning (ML) are revolutionizing industries by enabling machines to learn and make intelligent decisions.\n\n            ## Introduction to AI & ML\n            - Understanding AI and its applications in daily life.\n            - Difference between AI, Machine Learning, and Deep Learning.\n            - Types of AI: Narrow AI vs General AI vs Super AI.\n            - The importance of AI and ML in automation and problem-solving.\n            - Ethical considerations in AI development.\n\n            ## Basics of Machine Learning\n            - What is Machine Learning? Definition and real-world applications.\n            - Types of Machine Learning:\n                - Supervised Learning (Regression, Classification).\n                - Unsupervised Learning (Clustering, Anomaly Detection).\n                - Reinforcement Learning (Q-Learning, Deep Q-Networks).\n            - Key ML Concepts:\n                - Features, Labels, Training & Testing Data.\n                - Model Evaluation Metrics (Accuracy, Precision, Recall, F1-score).\n\n            ## AI & ML Tools\n            - Python Libraries for AI & ML: TensorFlow, PyTorch, Scikit-learn.\n            - Jupyter Notebook and Google Colab for ML experiments.\n            - Data Preprocessing using Pandas and NumPy.\n            - Visualization tools: Matplotlib, Seaborn.\n            - Basic AI Models: Neural Networks, Decision Trees, SVMs.\n",
+                    "quiz": [
+                        {
+                            "question": "What is the difference between AI and Machine Learning?",
+                            "options": ["AI is a subset of ML", "ML is a subset of AI", "AI and ML are the same", "AI is used only for robots"],
+                            "answer": "ML is a subset of AI",
+                            "explanation": "Machine Learning is a part of AI that enables machines to learn from data without explicit programming."
+                        },
+                        {
+                            "question": "Which library is commonly used for deep learning?",
+                            "options": ["NumPy", "Matplotlib", "TensorFlow", "Pandas"],
+                            "answer": "TensorFlow",
+                            "explanation": "TensorFlow is a widely used deep learning library developed by Google."
+                        },
+                        {
+                            "question": "What is supervised learning?",
+                            "options": ["Learning with labeled data", "Learning without data", "Learning with random data", "Learning with reinforcement"],
+                            "answer": "Learning with labeled data",
+                            "explanation": "Supervised learning is a type of ML where models learn from labeled datasets."
+                        },
+                        {
+                            "question": "Which of the following is NOT a type of AI?",
+                            "options": ["Narrow AI", "General AI", "Super AI", "Quantum AI"],
+                            "answer": "Quantum AI",
+                            "explanation": "Quantum AI is not a standard classification of AI; AI is typically categorized as Narrow AI, General AI, and Super AI."
+                        }
+                    ]
+                },
+                "intermediate": {
+                    "title": "AI & ML - Intermediate Level",
+                    "content": "At this level, we dive into deeper AI & ML concepts, including Neural Networks, NLP, and Computer Vision.\n\n            ## Neural Networks & Deep Learning\n            - Understanding Artificial Neural Networks (ANNs).\n            - Activation Functions: ReLU, Sigmoid, Softmax.\n            - Forward and Backpropagation Algorithms.\n            - Optimization Techniques: Gradient Descent, Adam Optimizer.\n            - Convolutional Neural Networks (CNNs) for image processing.\n\n            ## Natural Language Processing (NLP)\n            - Tokenization, Stop Words, Lemmatization, and Stemming.\n            - Word Embeddings: Word2Vec, GloVe, BERT.\n            - Sentiment Analysis and Named Entity Recognition (NER).\n            - Chatbots and Virtual Assistants.\n            - Sequence-to-Sequence Models for Text Generation.\n",
+                    "quiz": [
+                        {
+                            "question": "What is the function of an activation function in a neural network?",
+                            "options": ["To introduce non-linearity", "To remove noise", "To improve computation speed", "To clean data"],
+                            "answer": "To introduce non-linearity",
+                            "explanation": "Activation functions like ReLU and Sigmoid allow neural networks to model complex relationships in data."
+                        },
+                        {
+                            "question": "What is Word2Vec used for?",
+                            "options": ["Image classification", "Converting text into numerical vectors", "Generating deepfake videos", "Data encryption"],
+                            "answer": "Converting text into numerical vectors",
+                            "explanation": "Word2Vec converts words into dense numerical vectors, enabling machines to understand relationships between words."
+                        },
+                        {
+                            "question": "What is the role of convolutional layers in CNNs?",
+                            "options": ["To apply filters and extract features", "To generate text", "To optimize hyperparameters", "To preprocess images"],
+                            "answer": "To apply filters and extract features",
+                            "explanation": "Convolutional layers in CNNs apply filters to extract spatial patterns from images."
+                        },
+                        {
+                            "question": "Which of the following is an optimization technique used in deep learning?",
+                            "options": ["Gradient Descent", "Word Embeddings", "TF-IDF", "Confusion Matrix"],
+                            "answer": "Gradient Descent",
+                            "explanation": "Gradient Descent is an optimization technique used to minimize errors in ML models."
+                        }
+                    ]
+                },
+                "expert": {
+                    "title": "AI & ML - Expert Level",
+                    "content": "This level covers advanced AI & ML concepts such as Reinforcement Learning, Generative AI, and AI Ethics.\n\n            ## Reinforcement Learning\n            - Markov Decision Processes (MDP).\n            - Q-Learning and Deep Q Networks (DQN).\n            - Policy Gradient Methods.\n            - Applications: Game AI (AlphaGo), Robotics.\n\n            ## Generative AI & Large Language Models\n            - Understanding Generative Adversarial Networks (GANs).\n            - Variational Autoencoders (VAEs) for Image Generation.\n            - Large Language Models: GPT, LLaMA, PaLM.\n            - Text-to-Image Generation (DALL·E, Stable Diffusion).\n            - Deepfake Technologies and Ethical Considerations.\n",
+                    "quiz": [
+                        {
+                            "question": "What is Q-learning used for in AI?",
+                            "options": ["Supervised Learning", "Reinforcement Learning", "Unsupervised Learning", "Data Cleaning"],
+                            "answer": "Reinforcement Learning",
+                            "explanation": "Q-learning is a reinforcement learning algorithm used to train agents to make optimal decisions."
+                        },
+                        {
+                            "question": "Why is AI ethics important?",
+                            "options": ["To improve AI performance", "To ensure fairness and prevent bias", "To increase processing speed", "To remove outdated data"],
+                            "answer": "To ensure fairness and prevent bias",
+                            "explanation": "AI ethics ensures that AI systems are fair, transparent, and do not discriminate against any group."
+                        },
+                        {
+                            "question": "What is the primary goal of GANs?",
+                            "options": ["To generate new data samples", "To classify images", "To optimize search algorithms", "To clean datasets"],
+                            "answer": "To generate new data samples",
+                            "explanation": "Generative Adversarial Networks (GANs) are used to generate realistic synthetic data."
+                        },
+                        {
+                            "question": "Which AI model is widely used for text-to-image generation?",
+                            "options": ["GPT", "DALL·E", "BERT", "VGG16"],
+                            "answer": "DALL·E",
+                            "explanation": "DALL·E is an AI model developed by OpenAI for generating images from text descriptions."
+                        }
+                    ]
+                }
+            },        
+            "Cybersecurity": {
+                    "basic": {
+                        "title": "Cybersecurity - Basic Level",
+                        "content": "Cybersecurity is the practice of protecting systems, networks, and data from cyber threats and attacks.\n\n            ## Introduction to Cybersecurity\n            - What is Cybersecurity? Importance and Applications.\n            - Common Cyber Threats: Malware, Phishing, Ransomware, Social Engineering.\n            - Cybersecurity vs Information Security vs Ethical Hacking.\n            - CIA Triad: Confidentiality, Integrity, Availability.\n            - The Role of Firewalls and Antivirus Software.\n\n            ## Cybersecurity Fundamentals\n            - Basics of Encryption: Symmetric vs Asymmetric Encryption.\n            - Password Security: Best Practices for Strong Passwords.\n            - Network Security Basics: VPNs, Firewalls, IDS/IPS.\n            - Email Security and Phishing Awareness.\n            - Social Engineering Attacks and How to Avoid Them.\n",
+                        "quiz": [
+                            {
+                                "question": "What is the main goal of cybersecurity?",
+                                "options": ["To block the internet", "To protect systems and data from threats", "To hack into secure systems", "To remove computer viruses only"],
+                                "answer": "To protect systems and data from threats",
+                                "explanation": "Cybersecurity aims to secure digital assets from unauthorized access, data breaches, and cyberattacks."
+                            },
+                            {
+                                "question": "Which of the following is an example of social engineering?",
+                                "options": ["Using a strong password", "Phishing emails", "Installing antivirus software", "Using a VPN"],
+                                "answer": "Phishing emails",
+                                "explanation": "Phishing is a social engineering attack that tricks users into revealing sensitive information."
+                            },
+                            {
+                                "question": "What does the CIA Triad stand for in cybersecurity?",
+                                "options": ["Confidentiality, Integrity, Availability", "Cybersecurity, Information, Attack", "Control, Identity, Authentication", "Code, Internet, Access"],
+                                "answer": "Confidentiality, Integrity, Availability",
+                                "explanation": "The CIA Triad represents the three core principles of cybersecurity: protecting data confidentiality, maintaining its integrity, and ensuring availability."
+                            },
+                            {
+                                "question": "What is the purpose of a firewall?",
+                                "options": ["To block all incoming internet traffic", "To filter and monitor network traffic", "To increase internet speed", "To replace antivirus software"],
+                                "answer": "To filter and monitor network traffic",
+                                "explanation": "A firewall helps prevent unauthorized access by filtering network traffic."
+                            }
+                        ]
+                    }
+                },
+                "intermediate": {
+                        "title": "Cybersecurity - Intermediate Level",
+                        "content": "This level focuses on advanced cybersecurity concepts, including penetration testing, network security, and cryptography.\n\n            ## Ethical Hacking & Penetration Testing\n            - What is Ethical Hacking? Importance in Cybersecurity.\n            - Penetration Testing Process: Reconnaissance, Scanning, Exploitation.\n            - Kali Linux and Popular Hacking Tools (Nmap, Metasploit, Wireshark).\n            - Types of Cyber Attacks: SQL Injection, Man-in-the-Middle (MITM), DDoS.\n            - Wireless Security and Common Vulnerabilities.\n\n            ## Cryptography & Data Protection\n            - Hashing vs Encryption: SHA-256, MD5, AES, RSA.\n            - Public Key Infrastructure (PKI) and Digital Signatures.\n            - Secure Socket Layer (SSL) and HTTPS Security.\n            - Data Privacy Laws: GDPR, CCPA, HIPAA.\n",
+                        "quiz": [
+                            {
+                                "question": "What is the first phase in penetration testing?",
+                                "options": ["Exploitation", "Reconnaissance", "Scanning", "Privilege Escalation"],
+                                "answer": "Reconnaissance",
+                                "explanation": "Reconnaissance is the initial step in ethical hacking where attackers gather information about the target."
+                            },
+                            {
+                                "question": "Which encryption method uses two different keys?",
+                                "options": ["Symmetric Encryption", "Asymmetric Encryption", "Hashing", "Salting"],
+                                "answer": "Asymmetric Encryption",
+                                "explanation": "Asymmetric encryption uses a public and private key for secure communication."
+                            },
+                            {
+                                "question": "What is a Man-in-the-Middle (MITM) attack?",
+                                "options": ["An attack where malware deletes files", "A passive attack that monitors data", "An attack where a hacker intercepts communication between two parties", "An attack that encrypts files for ransom"],
+                                "answer": "An attack where a hacker intercepts communication between two parties",
+                                "explanation": "MITM attacks occur when an attacker secretly relays or alters communication between two parties."
+                            },
+                            {
+                                "question": "Which tool is commonly used for network packet analysis?",
+                                "options": ["Metasploit", "Nmap", "Wireshark", "John the Ripper"],
+                                "answer": "Wireshark",
+                                "explanation": "Wireshark is a popular tool used for analyzing network packets and identifying vulnerabilities."
+                            }
+                        ]
+                    },
+                    "expert": {
+                        "title": "Cybersecurity - Expert Level",
+                        "content": "This level covers advanced cybersecurity topics such as advanced threat analysis, digital forensics, and cyber defense strategies.\n\n            ## Advanced Threat Analysis\n            - Understanding Advanced Persistent Threats (APTs).\n            - Zero-Day Exploits and Vulnerability Assessment.\n            - Malware Analysis: Static vs Dynamic Analysis.\n            - Ransomware Attacks: Detection and Prevention.\n\n            ## Digital Forensics & Incident Response\n            - Cyber Forensics Tools: Autopsy, FTK, EnCase.\n            - Collecting Digital Evidence and Chain of Custody.\n            - Network Forensics: Identifying Anomalous Traffic.\n            - Reverse Engineering Malware for Threat Intelligence.\n\n            ## Cyber Defense Strategies\n            - Security Information and Event Management (SIEM) Systems.\n            - Threat Hunting and Behavioral Analysis.\n            - Red Team vs Blue Team vs Purple Team Exercises.\n            - Cloud Security: AWS, Azure, GCP Best Practices.\n",
+                        "quiz": [
+                            {
+                                "question": "What is an Advanced Persistent Threat (APT)?",
+                                "options": ["A virus that spreads quickly", "A long-term targeted cyberattack", "A software bug", "An email phishing scam"],
+                                "answer": "A long-term targeted cyberattack",
+                                "explanation": "APTs are prolonged, targeted cyberattacks aimed at infiltrating a system for extended periods."
+                            },
+                            {
+                                "question": "Which forensic tool is commonly used for analyzing disk images?",
+                                "options": ["Autopsy", "Nmap", "Metasploit", "Wireshark"],
+                                "answer": "Autopsy",
+                                "explanation": "Autopsy is a digital forensic tool used to analyze disk images and recover data from cyber incidents."
+                            },
+                            {
+                                "question": "What does a SIEM system do?",
+                                "options": ["Manages security policies", "Analyzes security events and alerts", "Monitors internet usage", "Performs data backups"],
+                                "answer": "Analyzes security events and alerts",
+                                "explanation": "SIEM (Security Information and Event Management) systems collect and analyze security event data to detect threats."
+                            },
+                            {
+                                "question": "What is a Zero-Day exploit?",
+                                "options": ["An exploit for which no patch is available", "An attack that lasts 24 hours", "A phishing scam", "A brute-force attack"],
+                                "answer": "An exploit for which no patch is available",
+                                "explanation": "A Zero-Day exploit is a vulnerability that is exploited before a security patch is developed."
+                            }
+                        ]
+                    }
+                }
+
+    
